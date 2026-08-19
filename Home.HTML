@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="AquaNest Washroom Designs - Explore modern, luxury, minimalist, spa and contemporary washroom interior designs.">
+
+    <meta name="keywords"
+        content="washroom design, bathroom design, modern bathroom, luxury bathroom, minimalist bathroom, bathroom gallery">
+
+    <meta name="author" content="Your Name">
+
+    <title>AquaNest | Beautiful Washroom Designs</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f3f7f7;
+            color: #263535;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #285b5d;
+        }
+
+        .logo span {
+            color: #63a6a7;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            font-size: 15px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #429496;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 570px;
+
+            background:
+                linear-gradient(
+                    rgba(20, 40, 40, 0.48),
+                    rgba(20, 40, 40, 0.48)
+                ),
+                url("https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1400&q=75");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            background: #579798;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .hero-btn:hover {
+            background: #397273;
+            transform: translateY(-3px);
+        }
+
+        /* COMMON SECTION */
+
+        .section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 38px;
+            color: #294d4e;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #718080;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* CATEGORIES */
+
+        .categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 45px;
+        }
+
+        .category-btn {
+            border: 1px solid #9abbbb;
+            background: white;
+            color: #376667;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: #397273;
+            color: white;
+        }
+
+        /* GALLERY */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.35s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+        }
+
+        .image-container {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card:hover img {
+            transform: scale(1.06);
+        }
+
+        .tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255, 255, 255, 0.92);
+            color: #356465;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card-content h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: #345556;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .features {
+            list-style: none;
+            margin-bottom: 18px;
+        }
+
+        .features li {
+            font-size: 13px;
+            margin-bottom: 6px;
+            color: #555;
+        }
+
+        .features li::before {
+            content: "✓";
+            color: #4f9293;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .details-btn {
+            border: none;
+            background: #397273;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .details-btn:hover {
+            background: #5d999a;
+        }
+
+        /* FEATURES */
+
+        .feature-section {
+            background: white;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-box {
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 12px;
+            background: #f0f6f6;
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .feature-box h3 {
+            color: #355758;
+            margin-bottom: 8px;
+        }
+
+        .feature-box p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: #dfeceb;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content h2 {
+            font-size: 36px;
+            color: #315556;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: #596b6b;
+            font-size: 16px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #243d3d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer h3 {
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            color: #bdcece;
+            font-size: 14px;
+        }
+
+        /* MODAL */
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: white;
+            max-width: 550px;
+            width: 100%;
+            border-radius: 15px;
+            padding: 30px;
+            position: relative;
+            animation: popup 0.3s ease;
+        }
+
+        @keyframes popup {
+            from {
+                transform: scale(0.8);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .close {
+            position: absolute;
+            right: 20px;
+            top: 15px;
+            font-size: 28px;
+            cursor: pointer;
+            color: #555;
+        }
+
+        .modal-content h2 {
+            color: #386566;
+            margin-bottom: 15px;
+        }
+
+        .modal-content h4 {
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #4b7f80;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: 500px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                Aqua<span>Nest</span>
+            </div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#designs">Designs</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Beautiful Washroom Designs</h1>
+
+            <p>
+                Discover elegant, modern and luxurious washroom
+                interiors designed for comfort and style.
+            </p>
+
+            <a href="#designs" class="hero-btn">
+                Explore Designs
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESIGN GALLERY -->
+
+    <section class="section" id="designs">
+
+        <div class="section-title">
+
+            <h2>Our Washroom Collection</h2>
+
+            <p>
+                Explore different bathroom styles and discover
+                the perfect design for your space.
+            </p>
+
+        </div>
+
+
+        <!-- CATEGORY BUTTONS -->
+
+        <div class="categories">
+
+            <button class="category-btn active"
+                onclick="filterDesigns('all', this)">
+                All Designs
+            </button>
+
+            <button class="category-btn"
+                onclick="filterDesigns('modern', this)">
+                Modern
+            </button>
+
+            <button class="category-btn"
+                onclick="filterDesigns('luxury', this)">
+                Luxury
+            </button>
+
+            <button class="category-btn"
+                onclick="filterDesigns('minimal', this)">
+                Minimalist
+            </button>
+
+            <button class="category-btn"
+                onclick="filterDesigns('spa', this)">
+                Spa Style
+            </button>
+
+            <button class="category-btn"
+                onclick="filterDesigns('contemporary', this)">
+                Contemporary
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY -->
+
+        <div class="gallery">
+
+
+            <!-- DESIGN 1 -->
+
+            <article class="card" data-category="modern">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=70"
+                        alt="Modern washroom interior with stylish tiles"
+                        loading="lazy">
+
+                    <span class="tag">Modern</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Modern Serenity</h3>
+
+                    <p>
+                        A clean modern washroom combining
+                        elegant tiles and practical design.
+                    </p>
+
+                    <ul class="features">
+                        <li>Rain shower</li>
+                        <li>Floating vanity</li>
+                        <li>LED mirror</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Modern Serenity',
+                        'A stylish modern washroom designed with clean lines, neutral colors and contemporary fixtures.',
+                        'Rain shower, floating vanity, LED mirror, wall-mounted storage and modern ceramic tiles.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESIGN 2 -->
+
+            <article class="card" data-category="luxury">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=70"
+                        alt="Luxury bathroom with elegant bathtub and modern fixtures"
+                        loading="lazy">
+
+                    <span class="tag">Luxury</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Luxury Retreat</h3>
+
+                    <p>
+                        A premium washroom inspired by luxury
+                        hotels and high-end interiors.
+                    </p>
+
+                    <ul class="features">
+                        <li>Freestanding bathtub</li>
+                        <li>Premium fixtures</li>
+                        <li>Designer lighting</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Luxury Retreat',
+                        'A luxurious washroom designed to provide a premium hotel-like experience at home.',
+                        'Freestanding bathtub, premium fixtures, designer lighting, marble surfaces and spacious vanity.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESIGN 3 -->
+
+            <article class="card" data-category="minimal">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=70"
+                        alt="Minimalist washroom with simple clean interior"
+                        loading="lazy">
+
+                    <span class="tag">Minimalist</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Minimal Balance</h3>
+
+                    <p>
+                        A simple and peaceful washroom focused
+                        on functionality and clean design.
+                    </p>
+
+                    <ul class="features">
+                        <li>Simple fixtures</li>
+                        <li>Neutral colors</li>
+                        <li>Smart storage</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Minimal Balance',
+                        'A minimalist washroom designed to maximize space while maintaining a clean appearance.',
+                        'Wall-mounted vanity, neutral tiles, frameless mirror, smart storage and simple fixtures.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESIGN 4 -->
+
+            <article class="card" data-category="spa">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=70"
+                        alt="Spa style bathroom with relaxing natural design"
+                        loading="lazy">
+
+                    <span class="tag">Spa Style</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Home Spa</h3>
+
+                    <p>
+                        A relaxing washroom inspired by peaceful
+                        luxury spa environments.
+                    </p>
+
+                    <ul class="features">
+                        <li>Rainfall shower</li>
+                        <li>Natural textures</li>
+                        <li>Relaxing lighting</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Home Spa',
+                        'A peaceful washroom designed to create a relaxing spa-like experience.',
+                        'Rainfall shower, natural stone textures, warm lighting, wooden details and indoor plants.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESIGN 5 -->
+
+            <article class="card" data-category="contemporary">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?auto=format&fit=crop&w=800&q=70"
+                        alt="Contemporary bathroom with stylish modern design"
+                        loading="lazy">
+
+                    <span class="tag">Contemporary</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Contemporary Edge</h3>
+
+                    <p>
+                        A fashionable washroom combining modern
+                        technology with attractive design.
+                    </p>
+
+                    <ul class="features">
+                        <li>Smart mirror</li>
+                        <li>Modern fittings</li>
+                        <li>Designer tiles</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Contemporary Edge',
+                        'A contemporary washroom that combines technology, comfort and modern aesthetics.',
+                        'Smart mirror, modern fittings, designer tiles, floating vanity and efficient storage.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- DESIGN 6 -->
+
+            <article class="card" data-category="modern">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=70"
+                        alt="Modern white bathroom with elegant shower design"
+                        loading="lazy">
+
+                    <span class="tag">Modern</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pure White</h3>
+
+                    <p>
+                        A bright and spacious washroom using
+                        white surfaces and natural lighting.
+                    </p>
+
+                    <ul class="features">
+                        <li>Glass shower</li>
+                        <li>White tiles</li>
+                        <li>Natural lighting</li>
+                    </ul>
+
+                    <button class="details-btn"
+                        onclick="showDetails(
+                        'Pure White',
+                        'A bright modern washroom designed around white surfaces and natural light.',
+                        'Glass shower enclosure, white tiles, large mirror, floating vanity and natural lighting.'
+                        )">
+                        View Details
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="feature-section" id="features">
+
+        <div class="section">
+
+            <div class="section-title">
+
+                <h2>Essential Washroom Features</h2>
+
+                <p>
+                    A well-designed washroom should combine
+                    functionality, hygiene and visual appeal.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <div class="feature-box">
+
+                    <div class="feature-icon">🚿</div>
+
+                    <h3>Modern Fixtures</h3>
+
+                    <p>
+                        High-quality showers, taps and bathroom
+                        fixtures improve functionality and comfort.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-box">
+
+                    <div class="feature-icon">💡</div>
+
+                    <h3>Smart Lighting</h3>
+
+                    <p>
+                        Proper lighting makes the washroom
+                        brighter, safer and more attractive.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-box">
+
+                    <div class="feature-icon">🧼</div>
+
+                    <h3>Smart Storage</h3>
+
+                    <p>
+                        Organized storage keeps the washroom
+                        clean and clutter-free.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <div class="section">
+
+            <div class="about-content">
+
+                <h2>About AquaNest</h2>
+
+                <p>
+                    AquaNest is a theme-based washroom design
+                    gallery created to showcase different
+                    bathroom interior styles. From modern and
+                    minimalist spaces to luxurious spa-inspired
+                    washrooms, this collection provides ideas
+                    for creating a comfortable and stylish space.
+                </p>
+
+                <br>
+
+                <p>
+                    This webpage demonstrates HTML, CSS,
+                    responsive web design, image optimization,
+                    navigation, category filtering and
+                    interactive elements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>AquaNest</h3>
+
+        <p>
+            Beautiful Washroom Designs | Web Development & Design Assignment
+        </p>
+
+        <p>
+            © 2026 AquaNest. Created for Academic Purpose.
+        </p>
+
+    </footer>
+
+
+    <!-- DETAILS POPUP -->
+
+    <div class="modal" id="detailsModal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">
+                &times;
+            </span>
+
+            <h2 id="modalTitle">
+                Washroom Design
+            </h2>
+
+            <h4>Details</h4>
+
+            <p id="modalDescription">
+                Washroom description.
+            </p>
+
+            <h4>Key Features</h4>
+
+            <p id="modalFeatures">
+                Washroom features.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function filterDesigns(category, button) {
+
+            const cards =
+                document.querySelectorAll(".card");
+
+            const buttons =
+                document.querySelectorAll(".category-btn");
+
+            buttons.forEach(function(btn) {
+                btn.classList.remove("active");
+            });
+
+            button.classList.add("active");
+
+            cards.forEach(function(card) {
+
+                if (
+                    category === "all" ||
+                    card.dataset.category === category
+                ) {
+
+                    card.style.display = "block";
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+        }
+
+
+        function showDetails(title, description, features) {
+
+            document.getElementById("modalTitle").innerText =
+                title;
+
+            document.getElementById("modalDescription").innerText =
+                description;
+
+            document.getElementById("modalFeatures").innerText =
+                features;
+
+            document.getElementById("detailsModal").style.display =
+                "flex";
+
+        }
+
+
+        function closeModal() {
+
+            document.getElementById("detailsModal").style.display =
+                "none";
+
+        }
+
+
+        window.onclick = function(event) {
+
+            const modal =
+                document.getElementById("detailsModal");
+
+            if (event.target === modal) {
+
+                modal.style.display = "none";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
